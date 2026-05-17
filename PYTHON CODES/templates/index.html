@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Cute Hearts</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    {% if show_hearts %}
+
+        <div class="heart heart1">💖</div>
+        <div class="heart heart2">💖</div>
+        <div class="heart heart3">💖</div>
+        <div class="heart heart4">💖</div>
+        <div class="heart heart5">💖</div>
+        <div class="heart heart6">💖</div>
+        <div class="heart heart7">💖</div>
+        <div class="heart heart8">💖</div>
+
+    {% endif %}
+
+    <div class="card">
+
+        <h1>🌸 Hi Love,it's Me 🌸</h1>
+
+        <a href="/love">
+
+            <button>
+                -- KLEK HIR --
+            </button>
+
+        </a>
+
+    </div>
+
+</body>
+</html>
